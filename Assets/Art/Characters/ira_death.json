@@ -1,0 +1,11 @@
+{
+  "entity": "ira",
+  "animation": "death",
+  "frameSize": [
+    32,
+    32
+  ],
+  "frameCount": 6,
+  "fps": 10,
+  "pivot": "bottom_center"
+}

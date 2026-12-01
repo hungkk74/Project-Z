@@ -1,0 +1,11 @@
+{
+  "entity": "ira",
+  "animation": "jump",
+  "frameSize": [
+    32,
+    32
+  ],
+  "frameCount": 2,
+  "fps": 8,
+  "pivot": "bottom_center"
+}

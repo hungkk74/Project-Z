@@ -1,0 +1,11 @@
+{
+  "entity": "ira",
+  "animation": "idle",
+  "frameSize": [
+    32,
+    32
+  ],
+  "frameCount": 4,
+  "fps": 6,
+  "pivot": "bottom_center"
+}

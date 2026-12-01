@@ -1,0 +1,11 @@
+{
+  "entity": "ira",
+  "animation": "roll",
+  "frameSize": [
+    32,
+    32
+  ],
+  "frameCount": 5,
+  "fps": 16,
+  "pivot": "bottom_center"
+}

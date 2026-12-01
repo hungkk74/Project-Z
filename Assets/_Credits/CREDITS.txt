@@ -1,0 +1,29 @@
+====================================================================
+SANDBOUND: Khúc Dạo Đầu — CREDITS & ASSET ATTRIBUTIONS (Đợt 1)
+====================================================================
+
+[BẮT BUỘC GIỮ NGUYÊN BẢN QUYỀN / GIẤY PHÉP]
+1. VT323 Font
+   - Author: Peter Hull (The VT323 Project Authors, peter.hull@oikoi.com)
+   - License: SIL Open Font License, Version 1.1 (Assets/Fonts/VT323_OFL.txt)
+   - Source: https://github.com/google/fonts/tree/main/ofl/vt323
+
+[CÁC GÓI CC0 (KHÔNG BẮT BUỘC GHI CÔNG, TRÂN TRỌNG CẢM ƠN TÁC GIẢ)]
+2. Generic Platformer Tiles
+   - Author: Surt
+   - License: CC0 (Public Domain)
+   - Source: https://opengameart.org/content/generic-platformer-tiles
+
+3. 512 Sound Effects (8-bit style)
+   - Author: SubspaceAudio (Juhani Junkala)
+   - License: CC0 (Public Domain)
+   - Source: https://opengameart.org/content/512-sound-effects-8-bit-style
+
+4. RPG Sound Pack
+   - Author: artisticdude
+   - License: CC0 (Public Domain)
+   - Source: https://opengameart.org/content/rpg-sound-pack
+
+[CHỜ BỔ SUNG Ở CÁC ĐỢT SAU]
+- Nhạc nền Incompetech (Kevin MacLeod — CC-BY 4.0) sẽ được bổ sung đầy đủ chuỗi ghi công bắt buộc tại Đợt 4 khi tải và đưa BGM vào dự án.
+- Các tệp có chữ PLACEHOLDER (`zaru_idle_PLACEHOLDER.png`, `cutscene_slide1_PLACEHOLDER.png`, `cutscene_slide2_PLACEHOLDER.png`) là tài nguyên tạm cho prototype.

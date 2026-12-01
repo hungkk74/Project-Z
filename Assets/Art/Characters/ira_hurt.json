@@ -1,0 +1,11 @@
+{
+  "entity": "ira",
+  "animation": "hurt",
+  "frameSize": [
+    32,
+    32
+  ],
+  "frameCount": 2,
+  "fps": 10,
+  "pivot": "bottom_center"
+}
