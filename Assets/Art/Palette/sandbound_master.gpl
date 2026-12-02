@@ -1,0 +1,45 @@
+GIMP Palette
+Name: SANDBOUND Master (41)
+Columns: 8
+# Exact hue-shifted palette for SANDBOUND 32-PPU Pixel Art
+ 20  15  28	ink_obsidian (#140f1c) - Added: deep warm-violet occlusion ink darker than #1e1830/#2a1a1f
+ 42  26  31	sand_deep (#2a1a1f) - Sa mac: darkest warm umber shadow
+ 74  42  46	sand_umber (#4a2a2e) - Sa mac: umber shadow
+122  59  46	sand_sienna (#7a3b2e) - Sa mac: terracotta-sienna cloth shadow
+168  83  47	sand_ochre (#a8532f) - Sa mac: rich ochre terracotta
+208 122  58	sand_copper (#d07a3a) - Sa mac: warm sunlit desert cloak/sand
+232 168  90	sand_amber (#e8a85a) - Sa mac: bright warm highlight
+242 207 138	sand_gold (#f2cf8a) - Sa mac: sunlit sand highlight
+255 241 207	sand_cream (#fff1cf) - Sa mac: warm specular glint
+ 30  24  48	dusk_night (#1e1830) - Chieu ta: midnight violet cavity shadow
+ 36  53  71	cham_deep (#243547) - Added: SE-Asian dark indigo dye shadow + steel cold shift
+ 58  45  82	dusk_indigo (#3a2d52) - Chieu ta: indigo-violet shadow
+ 59  92 120	cham_mid (#3b5c78) - Added: SE-Asian weathered indigo cloth (vai nhuom cham)
+ 94  71 119	dusk_plum (#5e4777) - Chieu ta: mid twilight / indigo-violet bounce
+138 106 158	dusk_lavender (#8a6a9e) - Chieu ta: distant mesa haze
+197 163 196	dusk_pastel (#c5a3c4) - Chieu ta: cool Dead-Cells cloth rim / dusk cloud
+243 217 177	sky_peach (#f3d9b1) - Troi: horizon sand-cream sky
+233 184 160	sky_blush (#e9b8a0) - Troi: warm pastel rose sky
+159 183 200	sky_slate (#9fb7c8) - Troi: pale cerulean sky & Dead-Cells cool rim highlight
+ 13  59  58	sap_abyss (#0d3b3a) - Le: deepest verdigris shadow
+ 19 115 107	sap_verdigris (#13736b) - Le: Dong Son oxidized green bronze & crystal shade
+ 31 181 154	sap_jade (#1fb59a) - Le: emerald-turquoise crystal body
+111 242 200	sap_neon (#6ff2c8) - Le: saturated bioluminescent cyan-mint glow
+214 255 240	sap_core (#d6fff0) - Le: crystal specular & core flash
+ 43  47  56	vael_iron_dark (#2b2f38) - Vael: dark cold riveted gunmetal
+ 74  80  92	vael_iron_mid (#4a505c) - Vael: brushed industrial steel
+125 132 145	vael_iron_lit (#7d8491) - Vael: steel specular slope
+ 91  76  54	vael_bronze_dark (#5b4c36) - Added: oiled 1920s bronze / wet khaki deep shadow
+140 122  82	vael_khaki_dark (#8c7a52) - Vael: khaki fabric & tarnished brass shadow
+185 176 154	vael_khaki_lit (#b9b09a) - Vael: pale colonial khaki / bleached dustcloth
+201 162  76	vael_brass (#c9a24c) - Vael: polished Dong Son / industrial brass
+154 149 140	ceramic_shadow (#9a958c) - Hoi Thinh Gia: ceramic / clean bandage shadow
+200 196 187	ceramic_mid (#c8c4bb) - Hoi Thinh Gia: glazed stoneware / wrap cloth
+233 230 223	ceramic_lit (#e9e6df) - Hoi Thinh Gia: high-value white glaze / linen specular
+184  49  47	fire_blood (#b8312f) - Lua/Mau: crimson blood / wrist stitch / heat ember
+255 122  61	fire_orange (#ff7a3d) - Lua/Mau: glowing coal & smear trail accent
+255 211 107	fire_yellow (#ffd36b) - Lua/Mau: intense spark & electric coil arc
+ 90  46  42	coral_deep (#5a2e2a) - Re/San ho: Cham burnt brick / root crevice shadow
+142  75  59	coral_mid (#8e4b3b) - Re/San ho: weathered terracotta bark & temple brick
+201 115  90	coral_lit (#c9735a) - Re/San ho: porous sunlit coral / brick face
+233 165 138	coral_peach (#e9a58a) - Re/San ho: pale coral rim / salt-dusted terracotta

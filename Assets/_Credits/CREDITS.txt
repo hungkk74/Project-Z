@@ -1,29 +1,20 @@
 ====================================================================
-SANDBOUND: Khúc Dạo Đầu — CREDITS & ASSET ATTRIBUTIONS (Đợt 1)
+SANDBOUND: CREDITS & ASSET ATTRIBUTIONS (Pixel Art Edition - Dot 1)
 ====================================================================
 
-[BẮT BUỘC GIỮ NGUYÊN BẢN QUYỀN / GIẤY PHÉP]
-1. VT323 Font
-   - Author: Peter Hull (The VT323 Project Authors, peter.hull@oikoi.com)
-   - License: SIL Open Font License, Version 1.1 (Assets/Fonts/VT323_OFL.txt)
-   - Source: https://github.com/google/fonts/tree/main/ofl/vt323
+[PHONG CHU MA NGUON MO (BAT BUOC GIU BAN QUYEN SIL OFL 1.1)]
+1. Lora Font Family - SIL OFL 1.1 (Assets/Fonts/Lora-OFL.txt)
+   Source: https://github.com/google/fonts/tree/main/ofl/lora
+2. Work Sans Font Family - SIL OFL 1.1 (Assets/Fonts/WorkSans-OFL.txt)
+   Source: https://github.com/google/fonts/tree/main/ofl/worksans
+3. IBM Plex Mono Font Family - SIL OFL 1.1 (Assets/Fonts/IBMPlexMono-OFL.txt)
+   Source: https://github.com/google/fonts/tree/main/ofl/ibmplexmono
 
-[CÁC GÓI CC0 (KHÔNG BẮT BUỘC GHI CÔNG, TRÂN TRỌNG CẢM ƠN TÁC GIẢ)]
-2. Generic Platformer Tiles
-   - Author: Surt
-   - License: CC0 (Public Domain)
-   - Source: https://opengameart.org/content/generic-platformer-tiles
+[AM THANH CC0 (PUBLIC DOMAIN)]
+4. 512 Sound Effects - SubspaceAudio (Juhani Junkala)
+   License: CC0 | Source: https://opengameart.org/content/512-sound-effects-8-bit-style
+5. RPG Sound Pack - artisticdude
+   License: CC0 | Source: https://opengameart.org/content/rpg-sound-pack
 
-3. 512 Sound Effects (8-bit style)
-   - Author: SubspaceAudio (Juhani Junkala)
-   - License: CC0 (Public Domain)
-   - Source: https://opengameart.org/content/512-sound-effects-8-bit-style
-
-4. RPG Sound Pack
-   - Author: artisticdude
-   - License: CC0 (Public Domain)
-   - Source: https://opengameart.org/content/rpg-sound-pack
-
-[CHỜ BỔ SUNG Ở CÁC ĐỢT SAU]
-- Nhạc nền Incompetech (Kevin MacLeod — CC-BY 4.0) sẽ được bổ sung đầy đủ chuỗi ghi công bắt buộc tại Đợt 4 khi tải và đưa BGM vào dự án.
-- Các tệp có chữ PLACEHOLDER (`zaru_idle_PLACEHOLDER.png`, `cutscene_slide1_PLACEHOLDER.png`, `cutscene_slide2_PLACEHOLDER.png`) là tài nguyên tạm cho prototype.
+[DO HOA PIXEL ART 32 PPU NGUYEN BAN SANDBOUND (DOT 1)]
+6. Toan bo pixel art trong Assets/Art/ (Palette 41 mau, Ira 64x64, Linh Vael 64x64, Tileset 32x32 Tien Don Chay, Moebius Parallax 640x360) duoc dung bang quy trinh 3D-to-pixel & pixel-craft rieng cua du an.

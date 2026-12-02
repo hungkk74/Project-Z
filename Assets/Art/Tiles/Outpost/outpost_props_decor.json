@@ -1,0 +1,28 @@
+{
+  "tileSize": [
+    32,
+    32
+  ],
+  "ppu": 32,
+  "propCount": 18,
+  "props": [
+    "cham_broken_pillar",
+    "banyan_hanging_roots",
+    "charred_timber_post",
+    "dongson_sun_relief",
+    "vael_oil_lantern",
+    "brass_fuel_barrel",
+    "sandbag_barricade",
+    "outpost_wooden_sign",
+    "buried_child_skull",
+    "cham_clay_amphora",
+    "crystal_ore_outcrop",
+    "tattered_crimson_banner",
+    "vael_steam_valve",
+    "rubble_keystone",
+    "desert_scrub_charred",
+    "iron_chains_hanging",
+    "vael_supply_crate",
+    "smoldering_campfire"
+  ]
+}

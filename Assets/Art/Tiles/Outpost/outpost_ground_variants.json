@@ -1,0 +1,14 @@
+{
+  "tileSize": [
+    32,
+    32
+  ],
+  "ppu": 32,
+  "variants": [
+    "sand_drift",
+    "dongson_frieze",
+    "scorched_hearth",
+    "vael_iron_grate",
+    "sap_fissure"
+  ]
+}

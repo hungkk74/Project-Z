@@ -1,0 +1,12 @@
+{
+  "entity": "vael_melee_soldier",
+  "animation": "stagger",
+  "frameSize": [
+    64,
+    64
+  ],
+  "frameCount": 4,
+  "fps": 12,
+  "ppu": 32,
+  "pivot": "bottom_center"
+}

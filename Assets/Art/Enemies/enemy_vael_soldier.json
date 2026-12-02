@@ -1,0 +1,12 @@
+{
+  "entity": "vael_melee_soldier",
+  "animation": "idle",
+  "frameSize": [
+    64,
+    64
+  ],
+  "frameCount": 6,
+  "fps": 7,
+  "ppu": 32,
+  "pivot": "bottom_center"
+}

@@ -1,0 +1,13 @@
+{
+  "entity": "ira_41",
+  "animation": "roll",
+  "weapon": "curved",
+  "frameSize": [
+    64,
+    64
+  ],
+  "frameCount": 6,
+  "fps": 16,
+  "ppu": 32,
+  "pivot": "bottom_center"
+}

@@ -1,0 +1,13 @@
+{
+  "entity": "ira_41",
+  "animation": "shoot",
+  "weapon": "crossbow",
+  "frameSize": [
+    64,
+    64
+  ],
+  "frameCount": 5,
+  "fps": 14,
+  "ppu": 32,
+  "pivot": "bottom_center"
+}
