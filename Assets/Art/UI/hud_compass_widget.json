@@ -1,0 +1,14 @@
+{
+  "uiElement": "hud_compass_widget",
+  "pixelArt": true,
+  "palette": "sandbound_master_41",
+  "referenceResolution": [
+    640,
+    360
+  ],
+  "scaleFactor": 1,
+  "canvasSize": [
+    48,
+    48
+  ]
+}

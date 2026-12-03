@@ -1,0 +1,21 @@
+{
+  "sprite": "ira_vfx_release",
+  "animation": "vfx_release",
+  "frameSize": [
+    96,
+    64
+  ],
+  "frameCount": 6,
+  "fps": 14,
+  "ppu": 32,
+  "pivot": "bottom_center",
+  "pivotNormalized": [
+    0.5,
+    0.0
+  ],
+  "anchor": [
+    64,
+    41
+  ],
+  "palette": "sandbound_master_41"
+}

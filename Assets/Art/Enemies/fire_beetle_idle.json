@@ -1,0 +1,16 @@
+{
+  "sprite": "fire_beetle_idle",
+  "animation": "idle",
+  "frameSize": [
+    64,
+    64
+  ],
+  "frameCount": 6,
+  "fps": 8,
+  "ppu": 32,
+  "pivot": [
+    0.5,
+    0.0
+  ],
+  "palette": "sandbound_master_41"
+}

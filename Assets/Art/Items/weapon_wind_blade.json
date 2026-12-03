@@ -1,0 +1,11 @@
+{
+  "icon": "weapon_wind_blade",
+  "size": [
+    32,
+    32
+  ],
+  "ppu": 32,
+  "pixelArt": true,
+  "palette": "sandbound_master_41",
+  "description": "Kiếm Lưỡi Gió khảm tinh thể xanh và chắn đồng Chăm."
+}

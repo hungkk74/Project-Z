@@ -1,0 +1,20 @@
+{
+  "sprite": "ira_crystal_arm_idle_stage3",
+  "animation": "idle",
+  "weapon": "crystal_arm",
+  "infectionStage": 3,
+  "frameSize": [
+    64,
+    64
+  ],
+  "frameCount": 6,
+  "fps": 8,
+  "ppu": 32,
+  "pivot": "bottom_center",
+  "pivotNormalized": [
+    0.5,
+    0.0
+  ],
+  "palette": "sandbound_master_41",
+  "baseSource": "ira_crystal_arm_idle.png"
+}

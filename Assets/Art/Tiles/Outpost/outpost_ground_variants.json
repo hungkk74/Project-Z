@@ -10,5 +10,7 @@
     "scorched_hearth",
     "vael_iron_grate",
     "sap_fissure"
-  ]
+  ],
+  "interiorVariants": 5,
+  "has2x2ChamRelief": true
 }

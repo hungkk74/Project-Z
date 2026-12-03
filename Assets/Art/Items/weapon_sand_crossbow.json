@@ -1,0 +1,11 @@
+{
+  "icon": "weapon_sand_crossbow",
+  "size": [
+    32,
+    32
+  ],
+  "ppu": 32,
+  "pixelArt": true,
+  "palette": "sandbound_master_41",
+  "description": "Nỏ Cát Hãng Vael lắp tên tinh thể."
+}

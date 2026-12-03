@@ -1,0 +1,11 @@
+{
+  "icon": "weapon_curved_blade",
+  "size": [
+    32,
+    32
+  ],
+  "ppu": 32,
+  "pixelArt": true,
+  "palette": "sandbound_master_41",
+  "description": "Dao Cong thép sa mạc chuôi đồng bọc da."
+}

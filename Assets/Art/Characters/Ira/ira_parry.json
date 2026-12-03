@@ -1,0 +1,31 @@
+{
+  "sprite": "ira_parry",
+  "animation": "parry",
+  "weapon": "crystal_arm",
+  "frameSize": [
+    96,
+    64
+  ],
+  "frameCount": 6,
+  "fps": 12,
+  "ppu": 32,
+  "pivot": "bottom_center",
+  "pivotNormalized": [
+    0.5,
+    0.0
+  ],
+  "palette": "sandbound_master_41",
+  "handAnchorF3": [
+    55,
+    37
+  ],
+  "headTopYPerFrame": [
+    19,
+    22,
+    23,
+    22,
+    20,
+    19
+  ],
+  "pipeline": "Blender 5.3 Flat-4-Band+MatID -> Per-Material Decode -> Palette Lock"
+}

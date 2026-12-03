@@ -1,0 +1,11 @@
+{
+  "icon": "item_crystal_sap",
+  "size": [
+    32,
+    32
+  ],
+  "ppu": 32,
+  "pixelArt": true,
+  "palette": "sandbound_master_41",
+  "description": "Lệ Thủy Tinh mọc trên mảnh vỏ Chồi san hô."
+}

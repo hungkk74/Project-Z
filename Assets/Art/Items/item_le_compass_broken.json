@@ -1,0 +1,11 @@
+{
+  "icon": "item_le_compass_broken",
+  "size": [
+    32,
+    32
+  ],
+  "ppu": 32,
+  "pixelArt": true,
+  "palette": "sandbound_master_41",
+  "description": "La bàn bị đập vỡ nứt rỉ nhựa Lệ."
+}

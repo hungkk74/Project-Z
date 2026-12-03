@@ -1,0 +1,11 @@
+{
+  "icon": "item_waterskin",
+  "size": [
+    32,
+    32
+  ],
+  "ppu": 32,
+  "pixelArt": true,
+  "palette": "sandbound_master_41",
+  "description": "Bình nước da thuộc bọc dây chàm khâu chỉ đồng."
+}

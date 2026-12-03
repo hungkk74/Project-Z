@@ -1,0 +1,18 @@
+{
+  "uiElement": "sandstorm_vignette_overlay",
+  "pixelArt": true,
+  "palette": "sandbound_master_41",
+  "referenceResolution": [
+    640,
+    360
+  ],
+  "scaleFactor": 3,
+  "pixelBlockSize": [
+    3,
+    3
+  ],
+  "canvasSize": [
+    1920,
+    1080
+  ]
+}

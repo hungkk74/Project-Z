@@ -1,0 +1,11 @@
+{
+  "icon": "item_le_compass",
+  "size": [
+    32,
+    32
+  ],
+  "ppu": 32,
+  "pixelArt": true,
+  "palette": "sandbound_master_41",
+  "description": "La bàn đồng thau 41 khấc phát sáng lõi Lệ Thủy Tinh."
+}

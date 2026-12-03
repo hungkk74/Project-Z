@@ -8,5 +8,10 @@
   "frameCount": 6,
   "fps": 7,
   "ppu": 32,
-  "pivot": "bottom_center"
+  "pivot": "bottom_center",
+  "pivotNormalized": [
+    0.5,
+    0.0
+  ],
+  "source": "vael_soldier_idle.png (Blender 5.3 + LibreSprite 1.3)"
 }
